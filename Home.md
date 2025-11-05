@@ -1,0 +1,3 @@
+Welcome to the Bombo6 wiki!
+
+Bare vent...
