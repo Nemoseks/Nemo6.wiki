@@ -1,3 +1,3 @@
-Welcome to the Nemo6 wiki!
+Velkommen til Nemo6 wiki!
 
 Bare vent...
