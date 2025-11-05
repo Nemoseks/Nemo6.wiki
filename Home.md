@@ -1,3 +1,3 @@
-Welcome to the Bombo6 wiki!
+Welcome to the Nemo6 wiki!
 
 Bare vent...
